@@ -1,0 +1,88 @@
+## TC_001: Valid Login
+
+Test Scenario: Verify login with valid username and password
+
+Precondition: User must have a valid registered account
+
+Test Steps:
+Open the login page.
+Enter valid username.
+Enter valid password
+Click on the Login button
+
+Expected Result: user should login successfullyand navigate to the home page
+
+Actual Result: To be updated after execution
+
+Status: Not Executed
+
+## TC_002: Invalid Password
+
+Test Scenario: Verify login with an invalid password
+
+Test Steps: 
+Open the login page
+Enter a valid username
+Enter an invalid password
+Click on the Login button
+
+Expected Result: Error message should be displayed and log should fail
+
+Actual Result: To be updated after execution
+
+Status: Not Executed
+
+## TC_003: Invalid Username
+
+Test Scenario: Verify login with an invalid username
+
+Test Steps:
+Open the login page
+Enter an invalid username
+Enter a valid password
+Click on the Login button
+
+Expected Result: Error message should be displayed and login should fail
+
+Actual Result: To be updated after execution
+
+Status: Not Executed
+
+## TC_004: Blank Username
+
+Test Scenario: Verify login with an empty username
+
+Test Steps:
+Open the login page
+Leave usernamefiled blank
+Enter a valid password
+Click on the Login button
+
+Ecepected Result: Username required validation message should be displayed
+
+Actual Result: To be updated after execution
+
+Status: Not Executed
+
+## TC_005: Blank Password
+
+Test Scenario: Verify login with an empty password
+
+Test Steps: 
+Open the login page
+Enter a valid username
+Leave password field blank
+Click on the Login button
+
+Expected Results: Password required validation message should be displayed
+
+Actual Result: To be updated after execution
+
+Status: Not Executed
+
+
+
+
+
+
+
